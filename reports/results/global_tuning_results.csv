@@ -1,0 +1,4 @@
+dataset,model,best_cv_macro_f1,test_accuracy,test_precision_macro,test_recall_macro,test_f1_macro,best_parameters,model_path
+Global,Logistic Regression,0.5772,0.6333,0.5714,0.5874,0.5699,{'classifier__C': 0.5},D:\AI_powered\ai-job-market-intelligence\models\tuned\global_logistic_regression_tuned.joblib
+Global,SGD Classifier,0.5749,0.6471,0.5615,0.564,0.5602,"{'classifier__alpha': 0.0001, 'classifier__penalty': 'l2'}",D:\AI_powered\ai-job-market-intelligence\models\tuned\global_sgd_classifier_tuned.joblib
+Global,Linear SVM,0.5731,0.6425,0.5579,0.5642,0.5588,{'classifier__C': 0.5},D:\AI_powered\ai-job-market-intelligence\models\tuned\global_linear_svm_tuned.joblib

@@ -1,0 +1,4 @@
+dataset,model,accuracy,precision_macro,recall_macro,f1_macro
+Pakistan,SGD Classifier,0.7758,0.7633,0.6015,0.6428
+Pakistan,Linear SVM,0.7668,0.7307,0.5972,0.6335
+Pakistan,Logistic Regression,0.6996,0.6036,0.5706,0.5775

@@ -1,0 +1,51 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+env/
+backend/venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Node.js
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Testing artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+playwright-report/
+test-results/
+frontend/playwright-report/
+frontend/test-results/
+
+# Generated datasets - obtain from documented sources
+data/raw/*.csv
+data/interim/*.csv
+data/processed/*.csv
+data/processed/features/*.npz
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

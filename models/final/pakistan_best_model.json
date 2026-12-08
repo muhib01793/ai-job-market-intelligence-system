@@ -1,0 +1,10 @@
+{
+    "dataset": "Pakistan",
+    "best_model": "SGD Classifier",
+    "accuracy": 0.7758,
+    "precision_macro": 0.7633,
+    "recall_macro": 0.6015,
+    "f1_macro": 0.6428,
+    "selection_metric": "f1_macro",
+    "model_file": "pakistan_best_model.joblib"
+}

@@ -1,0 +1,6 @@
+dataset,model,cv_macro_f1_mean,cv_macro_f1_std,test_accuracy,test_precision_macro,test_recall_macro,test_f1_macro,model_path
+Global,Logistic Regression,0.583,0.0177,0.632,0.5688,0.5864,0.5689,D:\AI_powered\ai-job-market-intelligence\models\trained\global_logistic_regression.joblib
+Global,SGD Classifier,0.5792,0.0187,0.6471,0.5615,0.564,0.5602,D:\AI_powered\ai-job-market-intelligence\models\trained\global_sgd_classifier.joblib
+Global,Linear SVM,0.5708,0.0156,0.6444,0.5626,0.5712,0.5649,D:\AI_powered\ai-job-market-intelligence\models\trained\global_linear_svm.joblib
+Global,Random Forest,0.5343,0.023,0.6667,0.5752,0.5527,0.5603,D:\AI_powered\ai-job-market-intelligence\models\trained\global_random_forest.joblib
+Global,Naive Bayes,0.5231,0.0273,0.6712,0.5871,0.5177,0.5302,D:\AI_powered\ai-job-market-intelligence\models\trained\global_naive_bayes.joblib

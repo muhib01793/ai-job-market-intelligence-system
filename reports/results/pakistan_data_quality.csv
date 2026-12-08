@@ -1,0 +1,10 @@
+column,data_type,missing_values,missing_percentage,unique_values,duplicate_rows_in_dataset
+Job Name,str,0,0.0,3838,1055
+label,str,5565,83.31,3,1055
+Company Name,str,663,9.93,2879,1055
+Job Type,str,0,0.0,2,1055
+Experience Required,str,0,0.0,17,1055
+Department,str,0,0.0,111,1055
+JD,str,0,0.0,5043,1055
+City,str,0,0.0,86,1055
+Date Posted,str,0,0.0,443,1055

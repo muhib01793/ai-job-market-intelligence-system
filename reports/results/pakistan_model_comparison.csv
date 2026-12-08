@@ -1,0 +1,6 @@
+dataset,model,cv_macro_f1_mean,cv_macro_f1_std,test_accuracy,test_precision_macro,test_recall_macro,test_f1_macro,model_path
+Pakistan,Linear SVM,0.5465,0.103,0.7668,0.7307,0.5972,0.6335,D:\AI_powered\ai-job-market-intelligence\models\trained\pakistan_linear_svm.joblib
+Pakistan,SGD Classifier,0.5462,0.1033,0.7758,0.7633,0.6015,0.6428,D:\AI_powered\ai-job-market-intelligence\models\trained\pakistan_sgd_classifier.joblib
+Pakistan,Logistic Regression,0.5439,0.0952,0.6996,0.6036,0.5706,0.5775,D:\AI_powered\ai-job-market-intelligence\models\trained\pakistan_logistic_regression.joblib
+Pakistan,Random Forest,0.5419,0.0725,0.7758,0.8084,0.5343,0.5892,D:\AI_powered\ai-job-market-intelligence\models\trained\pakistan_random_forest.joblib
+Pakistan,Naive Bayes,0.4962,0.0695,0.7534,0.9127,0.4564,0.4904,D:\AI_powered\ai-job-market-intelligence\models\trained\pakistan_naive_bayes.joblib

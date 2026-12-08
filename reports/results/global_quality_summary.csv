@@ -1,0 +1,2 @@
+dataset,total_rows,total_columns,duplicate_rows,missing_cells,completeness_percentage
+global,25000,16,12,203193,49.2

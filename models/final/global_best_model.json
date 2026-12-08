@@ -1,0 +1,10 @@
+{
+    "dataset": "Global",
+    "best_model": "Logistic Regression",
+    "accuracy": 0.632,
+    "precision_macro": 0.5688,
+    "recall_macro": 0.5864,
+    "f1_macro": 0.5689,
+    "selection_metric": "f1_macro",
+    "model_file": "global_best_model.joblib"
+}

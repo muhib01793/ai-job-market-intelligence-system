@@ -1,0 +1,17 @@
+column,data_type,missing_values,missing_percentage,unique_values,duplicate_rows_in_dataset
+ats,str,0,0.0,20,12
+company_name,str,0,0.0,7022,12
+title,str,0,0.0,21022,12
+department,str,15277,61.11,3921,12
+employment_type,str,15614,62.46,206,12
+workplace_type,str,17350,69.4,4,12
+city,str,15996,63.98,3651,12
+region,str,16971,67.88,888,12
+country_code,str,2380,9.52,106,12
+posted_at,str,3018,12.07,9220,12
+yc_batch,str,24730,98.92,40,12
+salary_min,float64,22947,91.79,713,12
+salary_max,float64,22953,91.81,723,12
+salary_currency,str,22949,91.8,15,12
+salary_period,str,23008,92.03,4,12
+url,str,0,0.0,24987,12
